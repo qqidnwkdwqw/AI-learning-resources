@@ -60,9 +60,9 @@
 
 | 学习阶段 | 资源（中文名 / English title） | 语言 | 学习侧重 | 内容与使用建议 |
 | --- | --- | --- | --- | --- |
-| 基础 | [Hugging Face 大语言模型课程 / Hugging Face LLM Course](https://huggingface.co/learn/llm-course/chapter1/1) | 英文 | 理论与工程兼顾 | 学习 Transformer、Tokenizer、Datasets 和模型微调。先跑通分词、数据处理与基础微调示例。 |
-| 基础 | [Transformers 任务文档 / Transformers 任务文档](https://huggingface.co/docs/transformers/tasks) | 英文 | 理论与工程兼顾 | 按文本分类、Token 分类等任务查看官方数据格式、模型调用和训练流程。 |
-| 基础→进阶 | [动手学深度学习 / Dive into Deep Learning](https://zh.d2l.ai/) | 中文 | 理论与工程兼顾 | 补充文本表示、注意力机制和训练方法。 |
+| 基础→进阶 | [Hugging Face 大语言模型课程 / Hugging Face LLM Course](https://huggingface.co/learn/llm-course/chapter1/1) | 英文 | 理论与工程兼顾 | 学习 Transformer、Tokenizer、Datasets 和模型微调。先跑通分词、数据处理与基础微调示例。  |
+| 基础→进阶 | [Transformers 任务文档 / Transformers 任务文档](https://huggingface.co/docs/transformers/tasks) | 英文 | 工程实践偏重 | 按文本分类、Token 分类等任务查看官方数据格式、模型调用和训练流程。  |
+| 基础→进阶 | [动手学深度学习 / Dive into Deep Learning](https://zh.d2l.ai/) | 中文 | 理论与工程兼顾 | 补充文本表示、注意力机制和训练方法。  |
 
 ## 主项目
 

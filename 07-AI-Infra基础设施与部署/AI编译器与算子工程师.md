@@ -62,9 +62,9 @@
 
 | 学习阶段 | 资源（中文名 / English title） | 语言 | 学习侧重 | 内容与使用建议 |
 | --- | --- | --- | --- | --- |
-| 进阶 | [CUDA 编程指南 / CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/) | 英文 | 理论与工程兼顾 | 解释线程组织、存储层次、同步与编程模型。 |
-| 进阶 | [Triton 官方教程 / Triton Tutorials](https://triton-lang.org/main/getting-started/tutorials/index.html) | 英文 | 理论与工程兼顾 | 包含向量加法、Softmax、矩阵乘等实现与基准测试。先验证正确性，再修改分块和调度参数测量性能。 |
-| 进阶 | [机器学习编译项目 / MLC](https://mlc.ai/) | 英文 | 工程实践偏重 | 机器学习编译社区入口，学习计算图、编译与代码生成。 |
+| 进阶 | [CUDA 编程指南 / CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/) | 英文 | 理论与工程兼顾 | 解释线程组织、存储层次、同步与编程模型。  |
+| 进阶 | [Triton 官方教程 / Triton Tutorials](https://triton-lang.org/main/getting-started/tutorials/index.html) | 英文 | 工程实践偏重 | 包含向量加法、Softmax、矩阵乘等实现与基准测试。先验证正确性，再修改分块和调度参数测量性能。  |
+| 进阶 | [机器学习编译项目 / MLC](https://mlc.ai/) | 英文 | 工程实践偏重 | 机器学习编译社区入口，学习计算图、编译与代码生成。  |
 
 ## 主项目
 

@@ -26,9 +26,9 @@
 
 | 学习阶段 | 资源（中文名 / English title） | 语言 | 学习侧重 | 内容与使用建议 |
 | --- | --- | --- | --- | --- |
-| 基础 | [Python 机器人算法示例 / PythonRobotics](https://atsushisakai.github.io/PythonRobotics/) | 英文 | 工程实践偏重 | Python 算法示例库，覆盖定位、规划与控制。 |
-| 基础→进阶 | [现代机器人学 / Modern Robotics: Mechanics, Planning, and Control](https://hades.mech.northwestern.edu/index.php/Modern_Robotics) | 英文 | 理论偏重 | 机器人学教材与代码，按运动学、动力学、控制顺序学习。 |
-| 进阶 | [Hugging Face 机器人学习课程 / Hugging Face Robotics Course](https://huggingface.co/learn/robotics-course/en/unit0/1) | 英文 | 理论与工程兼顾 | 机器人学习课程，包含数据和 LeRobot 实践。 |
-| 进阶 | [机器人学习工具库 / LeRobot](https://github.com/huggingface/lerobot) | 英文 | 工程实践偏重 | 机器人学习工具库，提供数据格式、策略训练、评估和机器人接入能力。 |
+| 基础 | [Python 机器人算法示例 / PythonRobotics](https://atsushisakai.github.io/PythonRobotics/) | 英文 | 工程实践偏重 | Python 算法示例库，覆盖定位、规划与控制。  |
+| 基础 | [Hugging Face 机器人学习课程 / Hugging Face Robotics Course](https://huggingface.co/learn/robotics-course/en/unit0/1) | 英文 | 理论与工程兼顾 | 机器人学习课程，包含数据和 LeRobot 实践。  |
+| 基础→进阶 | [现代机器人学 / Modern Robotics: Mechanics, Planning, and Control](https://hades.mech.northwestern.edu/index.php/Modern_Robotics) | 英文 | 理论偏重 | 机器人学教材与代码，按运动学、动力学、控制顺序学习。  |
+| 进阶 | [机器人学习工具库 / LeRobot](https://github.com/huggingface/lerobot) | 英文 | 工程实践偏重 | 机器人学习工具库，提供数据格式、策略训练、评估和机器人接入能力。  |
 
 先补数学、坐标变换和机器人学基础，再选择一个岗位方向。优先在公开数据集和仿真环境中建立可复现基线，再考虑实机。

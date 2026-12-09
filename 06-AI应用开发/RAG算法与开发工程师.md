@@ -63,9 +63,9 @@
 
 | 学习阶段 | 资源（中文名 / English title） | 语言 | 学习侧重 | 内容与使用建议 |
 | --- | --- | --- | --- | --- |
-| 基础→进阶 | [Haystack 官方文档 / Haystack Documentation](https://docs.haystack.deepset.ai/docs/intro) | 英文 | 工程实践偏重 | 介绍组件、管线、文档存储、检索与部署。先完成简单问答管线，再逐项加入重排、引用、评测和增量更新。 |
-| 基础→进阶 | [句向量与语义检索文档 / Sentence Transformers Documentation](https://www.sbert.net/) | 英文 | 工程实践偏重 | 包含向量编码、语义检索、模型训练和重排示例。 |
-| 基础→进阶 | [信息检索导论 / Introduction to Information Retrieval](https://nlp.stanford.edu/IR-book/information-retrieval-book.html) | 英文 | 理论偏重 | 补充倒排索引、检索评分与排序评估。 |
+| 基础→进阶 | [Haystack 官方文档 / Haystack Documentation](https://docs.haystack.deepset.ai/docs/intro) | 英文 | 工程实践偏重 | 介绍组件、管线、文档存储、检索与部署。先完成简单问答管线，再逐项加入重排、引用、评测和增量更新。  |
+| 基础→进阶 | [信息检索导论 / Introduction to Information Retrieval](https://nlp.stanford.edu/IR-book/information-retrieval-book.html) | 英文 | 理论偏重 | 补充倒排索引、检索评分与排序评估。  |
+| 进阶 | [句向量与语义检索文档 / Sentence Transformers Documentation](https://www.sbert.net/) | 英文 | 工程实践偏重 | 包含向量编码、语义检索、模型训练和重排示例。  |
 
 ## 主项目
 

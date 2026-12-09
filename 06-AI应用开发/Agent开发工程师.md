@@ -62,8 +62,8 @@
 
 | 学习阶段 | 资源（中文名 / English title） | 语言 | 学习侧重 | 内容与使用建议 |
 | --- | --- | --- | --- | --- |
-| 基础 | [Hugging Face 智能体课程 / Hugging Face Agents Course](https://huggingface.co/learn/agents-course/en/unit0/introduction) | 英文 | 理论与工程兼顾 | 官方 Agent 课程，介绍工具调用、Agent 工作方式、框架实践与评估。先完成基础工具示例，再用自己的任务集测试稳定性。 |
-| 基础→进阶 | [FastAPI 官方教程 / FastAPI Tutorial](https://fastapi.tiangolo.com/tutorial/) | 英文 | 理论与工程兼顾 | 学习将工具和 Agent 能力封装成可维护的接口。 |
+| 基础 | [Hugging Face 智能体课程 / Hugging Face Agents Course](https://huggingface.co/learn/agents-course/en/unit0/introduction) | 英文 | 理论与工程兼顾 | 官方 Agent 课程，介绍工具调用、Agent 工作方式、框架实践与评估。先完成基础工具示例，再用自己的任务集测试稳定性。  |
+| 基础→进阶 | [FastAPI 官方教程 / FastAPI Tutorial](https://fastapi.tiangolo.com/tutorial/) | 英文 | 工程实践偏重 | 学习将工具和 Agent 能力封装成可维护的接口。  |
 
 ## 主项目
 

@@ -25,10 +25,10 @@
 
 | 学习阶段 | 资源（中文名 / English title） | 语言 | 学习侧重 | 内容与使用建议 |
 | --- | --- | --- | --- | --- |
-| 基础 | [Hugging Face 大语言模型课程 / Hugging Face LLM Course](https://huggingface.co/learn/llm-course/chapter1/1) | 英文 | 理论与工程兼顾 | 学习 Transformer、Tokenizer、Datasets 和模型微调。 |
-| 基础 | [PyTorch 官方教程 / PyTorch Tutorials](https://pytorch.org/tutorials/) | 英文 | 理论与工程兼顾 | 掌握模型训练与实验代码。 |
-| 基础→进阶 | [动手学深度学习 / Dive into Deep Learning](https://zh.d2l.ai/) | 中文 | 理论与工程兼顾 | 补齐神经网络、优化和注意力机制基础。 |
-| 进阶 | [斯坦福语言模型课程 / Stanford CS336: Language Modeling from Scratch](https://cs336.stanford.edu/) | 英文 | 理论与工程兼顾 | 进阶学习语言模型实现、训练系统、数据处理与对齐。 |
+| 基础→进阶 | [Hugging Face 大语言模型课程 / Hugging Face LLM Course](https://huggingface.co/learn/llm-course/chapter1/1) | 英文 | 理论与工程兼顾 | 学习 Transformer、Tokenizer、Datasets 和模型微调。  |
+| 基础→进阶 | [动手学深度学习 / Dive into Deep Learning](https://zh.d2l.ai/) | 中文 | 理论与工程兼顾 | 补齐神经网络、优化和注意力机制基础。  |
+| 进阶 | [PyTorch 官方教程 / PyTorch Tutorials](https://pytorch.org/tutorials/) | 英文 | 工程实践偏重 | 掌握模型训练与实验代码。  |
+| 进阶 | [斯坦福语言模型课程 / Stanford CS336: Language Modeling from Scratch](https://cs336.stanford.edu/) | 英文 | 理论与工程兼顾 | 进阶学习语言模型实现、训练系统、数据处理与对齐。  |
 
 ## 建议学习顺序
 

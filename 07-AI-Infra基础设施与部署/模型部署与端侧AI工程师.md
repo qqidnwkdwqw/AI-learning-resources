@@ -62,8 +62,8 @@
 
 | 学习阶段 | 资源（中文名 / English title） | 语言 | 学习侧重 | 内容与使用建议 |
 | --- | --- | --- | --- | --- |
-| 基础→进阶 | [ONNX Runtime 教程 / ONNX Runtime Tutorials](https://onnxruntime.ai/docs/tutorials/) | 英文 | 理论与工程兼顾 | 提供多语言调用、PyTorch 模型部署与硬件执行相关示例。先导出并验证一个小模型，再选择目标设备、量化方案和应用接口。 |
-| 进阶 | [llama.cpp 本地推理项目 / llama.cpp](https://github.com/ggml-org/llama.cpp) | 英文 | 工程实践偏重 | C／C++ 大模型推理项目，包含模型运行、转换、量化、服务与性能测试相关工具。 |
+| 基础→进阶 | [ONNX Runtime 教程 / ONNX Runtime Tutorials](https://onnxruntime.ai/docs/tutorials/) | 英文 | 工程实践偏重 | 提供多语言调用、PyTorch 模型部署与硬件执行相关示例。先导出并验证一个小模型，再选择目标设备、量化方案和应用接口。  |
+| 进阶 | [llama.cpp 本地推理项目 / llama.cpp](https://github.com/ggml-org/llama.cpp) | 英文 | 工程实践偏重 | C／C++ 大模型推理项目，包含模型运行、转换、量化、服务与性能测试相关工具。  |
 
 ## 主项目
 

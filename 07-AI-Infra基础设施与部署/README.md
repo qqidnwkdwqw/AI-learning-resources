@@ -25,15 +25,15 @@ AI Infra 的共同目标是让模型训练和运行得更快、更稳，并合�
 
 ## 共同知识地图
 
-| 知识层 | 学习重点 | 资源入口（中文名 / English title） | 语言 | 学习侧重 |
-| --- | --- | --- | --- | --- |
-| 模型计算 | Transformer、张量形状、Attention、前向反向、显存组成 | [动手学深度学习 / Dive into Deep Learning](https://zh.d2l.ai/)、[斯坦福语言模型课程 / Stanford CS336](https://cs336.stanford.edu/) | 中文／英文 | 理论与工程兼顾 |
-| 计算机系统 | 进程线程、内存、并发、网络、文件与存储 | 操作系统、计算机网络、计算机体系结构基础教材 | 中文／英文可选 | 理论偏重 |
-| GPU | 线程组织、存储层次、带宽、同步、计算与访存瓶颈 | [CUDA 编程指南 / CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/) | 英文 | 理论与工程兼顾 |
-| 训练系统 | DDP、FSDP、张量并行、通信、检查点 | [PyTorch 分布式训练教程 / PyTorch Distributed Tutorials](https://docs.pytorch.org/tutorials/distributed.html) | 英文 | 工程实践偏重 |
-| 推理系统 | Prefill／Decode、KV Cache、批处理、调度 | [vLLM 官方文档 / vLLM Documentation](https://docs.vllm.ai/en/latest/) | 英文 | 工程实践偏重 |
-| 性能分析 | 正确计时、Profiler、吞吐、延迟、显存、瓶颈定位 | PyTorch Profiler、CS336 系统作业 | 英文 | 理论与工程兼顾 |
-| 算子开发 | 分块、融合、矩阵乘、归约、Attention | [Triton 官方教程 / Triton Tutorials](https://triton-lang.org/main/getting-started/tutorials/index.html) | 英文 | 工程实践偏重 |
+| 知识层 | 学习阶段 | 学习重点 | 资源入口（中文名 / English title） | 语言 | 学习侧重 |
+| --- | --- | --- | --- | --- | --- |
+| 模型计算 | 基础→进阶 | Transformer、张量形状、Attention、前向反向、显存组成 | [动手学深度学习 / Dive into Deep Learning](https://zh.d2l.ai/)、[斯坦福语言模型课程 / Stanford CS336](https://cs336.stanford.edu/) | 中文／英文 | 理论与工程兼顾 |
+| 计算机系统 | 基础 | 进程线程、内存、并发、网络、文件与存储 | 操作系统、计算机网络、计算机体系结构基础教材 | 中文／英文可选 | 理论偏重 |
+| GPU | 进阶 | 线程组织、存储层次、带宽、同步、计算与访存瓶颈 | [CUDA 编程指南 / CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/) | 英文 | 理论与工程兼顾 |
+| 训练系统 | 基础→进阶 | DDP、FSDP、张量并行、通信、检查点 | [PyTorch 分布式训练教程 / PyTorch Distributed Tutorials](https://docs.pytorch.org/tutorials/distributed.html) | 英文 | 工程实践偏重 |
+| 推理系统 | 进阶 | Prefill／Decode、KV Cache、批处理、调度 | [vLLM 官方文档 / vLLM Documentation](https://docs.vllm.ai/en/latest/) | 英文 | 工程实践偏重 |
+| 性能分析 | 进阶 | 正确计时、Profiler、吞吐、延迟、显存、瓶颈定位 | PyTorch Profiler、CS336 系统作业 | 英文 | 理论与工程兼顾 |
+| 算子开发 | 进阶 | 分块、融合、矩阵乘、归约、Attention | [Triton 官方教程 / Triton Tutorials](https://triton-lang.org/main/getting-started/tutorials/index.html) | 英文 | 工程实践偏重 |
 
 ## 建议学习顺序
 
