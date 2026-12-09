@@ -61,8 +61,10 @@
 
 ## 学习资源与使用建议
 
-- [PythonRobotics](https://atsushisakai.github.io/PythonRobotics/)：机器人算法示例与文档，覆盖定位、建图、路径规划和轨迹跟踪。先运行相关动画，再对照代码理解公式。
-- [ORB-SLAM3](https://github.com/UZ-SLAMLab/ORB_SLAM3)：视觉与视觉惯性 SLAM 开源系统，提供多种传感器设置及公开数据运行示例。先照 README 跑数据序列，检查轨迹与标定，再选跟踪、建图或回环模块深入。
+| 学习阶段 | 资源（中文名 / English title） | 语言 | 学习侧重 | 内容与使用建议 |
+| --- | --- | --- | --- | --- |
+| 基础 | [Python 机器人算法示例 / PythonRobotics](https://atsushisakai.github.io/PythonRobotics/) | 英文 | 工程实践偏重 | 机器人算法示例与文档，覆盖定位、建图、路径规划和轨迹跟踪。先运行相关动画，再对照代码理解公式。 |
+| 进阶 | [ORB-SLAM3 视觉 SLAM 系统 / ORB-SLAM3](https://github.com/UZ-SLAMLab/ORB_SLAM3) | 英文 | 工程实践偏重 | 视觉与视觉惯性 SLAM 开源系统，提供多种传感器设置及公开数据运行示例。先照 README 跑数据序列，检查轨迹与标定，再选跟踪、建图或回环模块深入。 |
 
 ## 主项目
 

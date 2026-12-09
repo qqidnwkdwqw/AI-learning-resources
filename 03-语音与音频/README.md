@@ -23,8 +23,10 @@
 
 ## 共同学习资源
 
-- [Hugging Face Audio Course](https://huggingface.co/learn/audio-course/chapter0/introduction)：官方音频课程，包含音频表示、处理和模型任务；先从采样率、波形与频谱学起。
-- [ESPnet](https://espnet.github.io/espnet/)：语音训练工具箱，提供识别、合成与增强等任务的代码和训练配方。
-- [PyTorch 官方教程](https://pytorch.org/tutorials/)：掌握深度学习训练流程。
+| 学习阶段 | 资源（中文名 / English title） | 语言 | 学习侧重 | 内容与使用建议 |
+| --- | --- | --- | --- | --- |
+| 基础 | [Hugging Face 音频课程 / Hugging Face Audio Course](https://huggingface.co/learn/audio-course/chapter0/introduction) | 英文 | 理论与工程兼顾 | 官方音频课程，包含音频表示、处理和模型任务；先从采样率、波形与频谱学起。 |
+| 基础 | [PyTorch 官方教程 / PyTorch Tutorials](https://pytorch.org/tutorials/) | 英文 | 理论与工程兼顾 | 掌握深度学习训练流程。 |
+| 进阶 | [ESPnet 语音处理工具箱 / ESPnet](https://espnet.github.io/espnet/) | 英文 | 工程实践偏重 | 语音训练工具箱，提供识别、合成与增强等任务的代码和训练配方。 |
 
 建议先理解音频信号和基本特征，再选择 ASR、TTS 或音频增强任务。具备基础后再进入语音大模型；项目应同时评估质量、延迟和未见场景泛化。

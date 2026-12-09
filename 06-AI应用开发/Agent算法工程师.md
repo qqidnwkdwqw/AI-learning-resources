@@ -61,8 +61,10 @@
 
 ## 学习资源与使用建议
 
-- [Hugging Face Deep RL Course](https://huggingface.co/learn/deep-rl-course/en/unit0/introduction)：深度强化学习课程，介绍智能体、环境、奖励及主要算法，并配套实验。
-- [verl](https://verl.readthedocs.io/en/latest/)：大模型强化学习后训练框架，提供数据、奖励、训练配置和示例。先跑最小示例，再接入自己的环境与奖励函数。
+| 学习阶段 | 资源（中文名 / English title） | 语言 | 学习侧重 | 内容与使用建议 |
+| --- | --- | --- | --- | --- |
+| 基础 | [Hugging Face 深度强化学习课程 / Hugging Face Deep RL Course](https://huggingface.co/learn/deep-rl-course/en/unit0/introduction) | 英文 | 理论与工程兼顾 | 深度强化学习课程，介绍智能体、环境、奖励及主要算法，并配套实验。 |
+| 进阶 | [大模型强化学习框架 / verl](https://verl.readthedocs.io/en/latest/) | 英文 | 工程实践偏重 | 大模型强化学习后训练框架，提供数据、奖励、训练配置和示例。先跑最小示例，再接入自己的环境与奖励函数。 |
 
 ## 主项目
 

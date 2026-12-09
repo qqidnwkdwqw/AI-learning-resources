@@ -22,27 +22,22 @@
 | 图像／视频生成算法工程师 | 扩散模型、图像生成、编辑与视频生成 | [进入文档](图像与视频生成算法工程师.md) |
 | 三维视觉算法工程师 | 相机几何、三维重建、深度估计与新视角生成 | [进入文档](三维视觉算法工程师.md) |
 
-## 快速入门资料
+## 学习资源
 
-按入门效率和实用性筛选。先看概念、再动手处理图像，最后学习 CNN 和 PyTorch。
+基础课程、系统教材和官方文档统一放在一张表中，按学习阶段排列。语言指资源主要正文或授课语言。
 
-| 资源 | 时间 | 内容与用途 |
-| --- | ---: | --- |
-| [Microsoft：Introduction to Computer Vision](https://learn.microsoft.com/en-us/training/modules/introduction-computer-vision/) | 34 分钟 | 快速认识视觉任务、图像处理、CNN 和 ViT；适合建立整体概念 |
-| [OpenCV Bootcamp](https://opencv.org/university/free-opencv-course/) | 约 3 小时 | 官方免费课程，包含图像读写、基本处理、滤波、视频和特征等实践 |
-| [CNN Explainer](https://poloclub.github.io/cnn-explainer/) | 按需交互 | 可视化观察卷积、特征图、ReLU、池化和分类过程；适合建立 CNN 直觉 |
-| [Kaggle Learn：Computer Vision](https://www.kaggle.com/learn/computer-vision) | 约 4 小时 | 通过短教程和练习学习卷积、池化、步长、填充和数据增强；代码使用 TensorFlow/Keras，重点借鉴概念即可 |
-| [PyTorch：Learn the Basics](https://docs.pytorch.org/tutorials/beginner/basics/intro.html) | 按章节学习 | 学习张量、数据加载、模型构建、自动求导和训练流程 |
-| [PyTorch：Transfer Learning](https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html) | 按教程实践 | 使用预训练 CNN 完成图像分类，练习微调和模型评估 |
-
-## 后续系统学习
-
-以下资料内容更完整，适合完成快速入门后再深入，不必一开始通读。
-
-- [动手学深度学习（D2L）](https://zh.d2l.ai/)：中文教材，重点阅读 CNN、现代卷积网络、目标检测和语义分割章节，兼顾推导与代码。
-- [Stanford CS231n](https://cs231n.stanford.edu/) / [课程笔记](https://cs231n.github.io/)：系统学习深度学习视觉理论，适合进一步理解网络结构、训练方法和视觉任务。
-- [Torchvision 文档](https://docs.pytorch.org/vision/stable/index.html)：查询 PyTorch 视觉模型、数据集、预训练权重和图像变换。
-- [Hugging Face Tasks](https://huggingface.co/tasks)：按图像分类、检测、分割等任务查找模型和示例。
+| 学习阶段 | 资源（中文名 / English title） | 时间 | 语言 | 学习侧重 | 内容与使用建议 |
+| --- | --- | ---: | --- | --- | --- |
+| 基础 | [计算机视觉简介 / Introduction to Computer Vision](https://learn.microsoft.com/en-us/training/modules/introduction-computer-vision/) | 34 分钟 | 英文 | 理论偏重 | 快速认识视觉任务、图像处理、CNN 和 ViT，建立整体概念。 |
+| 基础 | [OpenCV 入门训练营 / OpenCV Bootcamp](https://opencv.org/university/free-opencv-course/) | 约 3 小时 | 英文 | 工程实践偏重 | 官方免费课程，包含图像读写、基本处理、滤波、视频和特征等实践。 |
+| 基础 | [CNN 可视化解释器 / CNN Explainer](https://poloclub.github.io/cnn-explainer/) | 按需交互 | 英文 | 理论偏重 | 交互式观察卷积、特征图、ReLU、池化和分类过程，建立 CNN 直觉。 |
+| 基础 | [Kaggle 计算机视觉课程 / Kaggle Learn: Computer Vision](https://www.kaggle.com/learn/computer-vision) | 约 4 小时 | 英文 | 理论与工程兼顾 | 通过短教程和练习学习卷积、池化、步长、填充和数据增强；代码使用 TensorFlow/Keras，重点借鉴概念即可。 |
+| 基础 | [PyTorch 基础教程 / Learn the Basics](https://docs.pytorch.org/tutorials/beginner/basics/intro.html) | 按章节学习 | 英文 | 工程实践偏重 | 学习张量、数据加载、模型构建、自动求导和训练流程。 |
+| 基础→进阶 | [动手学深度学习 / Dive into Deep Learning](https://zh.d2l.ai/) | 按章节学习 | 中文 | 理论与工程兼顾 | 中文教材，重点阅读 CNN、现代卷积网络、目标检测和语义分割章节，兼顾推导与代码。 |
+| 基础→进阶 | [斯坦福计算机视觉课程 / CS231n: Deep Learning for Computer Vision](https://cs231n.stanford.edu/) | 按课程学习 | 英文 | 理论与工程兼顾 | 系统学习深度学习视觉理论，适合深入理解网络结构、训练方法和视觉任务。 |
+| 基础→进阶 | [PyTorch 迁移学习教程 / Transfer Learning for Computer Vision](https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html) | 按教程实践 | 英文 | 工程实践偏重 | 使用预训练 CNN 完成图像分类，练习微调和模型评估。 |
+| 进阶 | [Torchvision 官方文档 / Torchvision Documentation](https://docs.pytorch.org/vision/stable/index.html) | 按需查阅 | 英文 | 工程实践偏重 | 查询 PyTorch 视觉模型、数据集、预训练权重和图像变换。 |
+| 进阶 | [Hugging Face 任务索引 / Hugging Face Tasks](https://huggingface.co/tasks) | 按需查阅 | 英文 | 工程实践偏重 | 按图像分类、检测、分割等任务查找模型和示例。 |
 
 ## 推荐学习顺序
 

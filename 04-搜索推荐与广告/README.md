@@ -22,10 +22,12 @@
 
 ## 共同学习资源
 
-- [Introduction to Information Retrieval](https://nlp.stanford.edu/IR-book/information-retrieval-book.html)：经典信息检索教材。
-- [Sentence Transformers](https://www.sbert.net/)：向量编码、语义检索、模型训练和重排示例。
-- [Datawhale Fun-Rec](https://github.com/datawhalechina/fun-rec)：中文推荐系统学习与实践资料。
-- [RecBole](https://recbole.io/)：推荐算法统一实验框架。
-- [FuxiCTR](https://github.com/reczoo/FuxiCTR)：CTR 预估实验框架。
+| 学习阶段 | 资源（中文名 / English title） | 语言 | 学习侧重 | 内容与使用建议 |
+| --- | --- | --- | --- | --- |
+| 基础 | [推荐系统实践教程 / Datawhale Fun-Rec](https://github.com/datawhalechina/fun-rec) | 中文 | 工程实践偏重 | 中文推荐系统学习与实践资料。 |
+| 基础→进阶 | [信息检索导论 / Introduction to Information Retrieval](https://nlp.stanford.edu/IR-book/information-retrieval-book.html) | 英文 | 理论偏重 | 经典信息检索教材。 |
+| 基础→进阶 | [句向量与语义检索文档 / Sentence Transformers Documentation](https://www.sbert.net/) | 英文 | 工程实践偏重 | 向量编码、语义检索、模型训练和重排示例。 |
+| 基础→进阶 | [推荐算法实验框架 / RecBole](https://recbole.io/) | 英文 | 工程实践偏重 | 推荐算法统一实验框架。 |
+| 基础→进阶 | [点击率预估框架 / FuxiCTR](https://github.com/reczoo/FuxiCTR) | 英文 | 工程实践偏重 | CTR 预估实验框架。 |
 
 先掌握传统检索和排序指标，再学习向量检索、双塔召回和深度排序。推荐和广告项目必须注意时间切分、数据泄漏和类别不平衡；离线指标不能直接等同于线上业务收益。
